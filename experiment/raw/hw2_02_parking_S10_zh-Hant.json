@@ -1,0 +1,250 @@
+{
+  "version": "hw2",
+  "run_id": "20261205T161256Z-dd7d722510a9",
+  "started": "2026-12-05T16:12:56.274450+00:00",
+  "task": "02_parking",
+  "language": "zh-Hant",
+  "submission": "S10.py",
+  "sha256": "717b95cc77ce0edec0b9d8797c26bcabfbaba884a44dcdfbb7d16eca10b1c40f",
+  "model": "llama3.2:3b",
+  "ollama_url": "http://host.containers.internal:11434",
+  "max_checks": 2,
+  "trace": [
+    {
+      "type": "user_input",
+      "task": "02_parking",
+      "submission": "S10.py",
+      "language": "zh-Hant"
+    },
+    {
+      "type": "event",
+      "event": "decision",
+      "by": "workflow",
+      "action": "run_official",
+      "reason": "Apply identical official cases before diagnostic checks."
+    },
+    {
+      "type": "tool_call",
+      "name": "run_official",
+      "case_id": null
+    },
+    {
+      "type": "observation",
+      "observation": [
+        {
+          "case_id": "T01",
+          "stdin": "61\n",
+          "expected_stdout": "60\n",
+          "status": "pass",
+          "actual_stdout": "60\n"
+        },
+        {
+          "case_id": "T02",
+          "stdin": "0\n",
+          "expected_stdout": "0\n",
+          "status": "pass",
+          "actual_stdout": "0\n"
+        },
+        {
+          "case_id": "T03",
+          "stdin": "1\n",
+          "expected_stdout": "30\n",
+          "status": "pass",
+          "actual_stdout": "30\n"
+        },
+        {
+          "case_id": "T04",
+          "stdin": "60\n",
+          "expected_stdout": "30\n",
+          "status": "pass",
+          "actual_stdout": "30\n"
+        },
+        {
+          "case_id": "T05",
+          "stdin": "120\n",
+          "expected_stdout": "60\n",
+          "status": "pass",
+          "actual_stdout": "60\n"
+        },
+        {
+          "case_id": "T06",
+          "stdin": "121\n",
+          "expected_stdout": "80\n",
+          "status": "pass",
+          "actual_stdout": "80\n"
+        },
+        {
+          "case_id": "T07",
+          "stdin": "300\n",
+          "expected_stdout": "120\n",
+          "status": "pass",
+          "actual_stdout": "120\n"
+        },
+        {
+          "case_id": "T08",
+          "stdin": "301\n",
+          "expected_stdout": "130\n",
+          "status": "pass",
+          "actual_stdout": "130\n"
+        },
+        {
+          "case_id": "T09",
+          "stdin": "540\n",
+          "expected_stdout": "160\n",
+          "status": "wrong_output",
+          "actual_stdout": "150\n"
+        },
+        {
+          "case_id": "T10",
+          "stdin": "1440\n",
+          "expected_stdout": "160\n",
+          "status": "wrong_output",
+          "actual_stdout": "150\n"
+        }
+      ]
+    },
+    {
+      "type": "event",
+      "event": "decision",
+      "by": "model",
+      "action": "inspect_T09",
+      "reason": "要確定原因，先檢視 failed official case T09 的 input 和 traceback 或 output。"
+    },
+    {
+      "type": "tool_call",
+      "name": "inspect_case",
+      "case_id": "T09"
+    },
+    {
+      "type": "observation",
+      "observation": {
+        "case_id": "T09",
+        "stdin": "540\n",
+        "expected_stdout": "160\n",
+        "status": "wrong_output",
+        "actual_stdout": "150\n"
+      }
+    },
+    {
+      "type": "event",
+      "event": "decision",
+      "by": "model",
+      "action": "inspect_T10",
+      "reason": "要確定原因，需要查看 failed official case 的 input 和 traceback 或 output。"
+    },
+    {
+      "type": "tool_call",
+      "name": "inspect_case",
+      "case_id": "T10"
+    },
+    {
+      "type": "observation",
+      "observation": {
+        "case_id": "T10",
+        "stdin": "1440\n",
+        "expected_stdout": "160\n",
+        "status": "wrong_output",
+        "actual_stdout": "150\n"
+      }
+    },
+    {
+      "type": "event",
+      "event": "decision",
+      "by": "model",
+      "action": "grade",
+      "reason": "已經有 10 個正式案例，且程式碼已經提供，故可以直接評分。"
+    }
+  ],
+  "result": {
+    "official_passes": 8,
+    "official_count": 10,
+    "functional_points": 48,
+    "status": "needs_review",
+    "observation": "T09，輸入 '540\\n'，實際 '150\\n'，預期 '160\\n'。",
+    "reason": "The model supplied a line number in place of a grading rationale.",
+    "model_draft": {
+      "main_algorithm": 12,
+      "boundary": 8,
+      "specification": 10,
+      "readability": 3,
+      "source_line": 1,
+      "algorithm_note": "L3",
+      "specification_note": "L4~L7",
+      "readability_note": "程式流暢易追蹤，命名清楚，有效簡潔。",
+      "suggestion": "在計算每小時費率時，考慮使用整數除法（//），避免浮點數問題。"
+    }
+  },
+  "finished": "2026-12-05T16:13:09.895538+00:00",
+  "test_results": [
+    {
+      "case_id": "T01",
+      "stdin": "61\n",
+      "expected_stdout": "60\n",
+      "status": "pass",
+      "actual_stdout": "60\n"
+    },
+    {
+      "case_id": "T02",
+      "stdin": "0\n",
+      "expected_stdout": "0\n",
+      "status": "pass",
+      "actual_stdout": "0\n"
+    },
+    {
+      "case_id": "T03",
+      "stdin": "1\n",
+      "expected_stdout": "30\n",
+      "status": "pass",
+      "actual_stdout": "30\n"
+    },
+    {
+      "case_id": "T04",
+      "stdin": "60\n",
+      "expected_stdout": "30\n",
+      "status": "pass",
+      "actual_stdout": "30\n"
+    },
+    {
+      "case_id": "T05",
+      "stdin": "120\n",
+      "expected_stdout": "60\n",
+      "status": "pass",
+      "actual_stdout": "60\n"
+    },
+    {
+      "case_id": "T06",
+      "stdin": "121\n",
+      "expected_stdout": "80\n",
+      "status": "pass",
+      "actual_stdout": "80\n"
+    },
+    {
+      "case_id": "T07",
+      "stdin": "300\n",
+      "expected_stdout": "120\n",
+      "status": "pass",
+      "actual_stdout": "120\n"
+    },
+    {
+      "case_id": "T08",
+      "stdin": "301\n",
+      "expected_stdout": "130\n",
+      "status": "pass",
+      "actual_stdout": "130\n"
+    },
+    {
+      "case_id": "T09",
+      "stdin": "540\n",
+      "expected_stdout": "160\n",
+      "status": "wrong_output",
+      "actual_stdout": "150\n"
+    },
+    {
+      "case_id": "T10",
+      "stdin": "1440\n",
+      "expected_stdout": "160\n",
+      "status": "wrong_output",
+      "actual_stdout": "150\n"
+    }
+  ]
+}

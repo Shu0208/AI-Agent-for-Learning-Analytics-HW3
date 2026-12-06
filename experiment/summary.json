@@ -1,0 +1,215 @@
+{
+  "exploratory_drafts": [
+    {
+      "task": "01_scores",
+      "sample": "S02",
+      "draft": 10,
+      "revised": 10
+    },
+    {
+      "task": "01_scores",
+      "sample": "S04",
+      "draft": 12,
+      "revised": 12
+    },
+    {
+      "task": "01_scores",
+      "sample": "S08",
+      "draft": 10,
+      "revised": 10
+    },
+    {
+      "task": "01_scores",
+      "sample": "S14",
+      "draft": 5,
+      "revised": 5
+    },
+    {
+      "task": "02_parking",
+      "sample": "S02",
+      "draft": 7,
+      "revised": 7
+    },
+    {
+      "task": "02_parking",
+      "sample": "S05",
+      "draft": 7,
+      "revised": 7
+    },
+    {
+      "task": "02_parking",
+      "sample": "S10",
+      "draft": 7,
+      "revised": 7
+    },
+    {
+      "task": "03_words",
+      "sample": "S03",
+      "draft": 10,
+      "revised": 10
+    },
+    {
+      "task": "03_words",
+      "sample": "S07",
+      "draft": 5,
+      "revised": 5
+    },
+    {
+      "task": "03_words",
+      "sample": "S10",
+      "draft": 6,
+      "revised": 6
+    }
+  ],
+  "pairs": [
+    {
+      "task": "01_scores",
+      "sample": "S02",
+      "hw3": 10
+    },
+    {
+      "task": "01_scores",
+      "sample": "S04",
+      "hw3": 12
+    },
+    {
+      "task": "01_scores",
+      "sample": "S08",
+      "hw2": 0,
+      "hw3": 10
+    },
+    {
+      "task": "01_scores",
+      "sample": "S14",
+      "hw2": 5,
+      "hw3": 5
+    },
+    {
+      "task": "02_parking",
+      "sample": "S02",
+      "hw2": 14,
+      "hw3": 7
+    },
+    {
+      "task": "02_parking",
+      "sample": "S05",
+      "hw3": 7
+    },
+    {
+      "task": "02_parking",
+      "sample": "S10",
+      "hw3": 7
+    },
+    {
+      "task": "03_words",
+      "sample": "S03",
+      "hw3": 10
+    },
+    {
+      "task": "03_words",
+      "sample": "S07",
+      "hw3": 5
+    },
+    {
+      "task": "03_words",
+      "sample": "S10",
+      "hw2": 1,
+      "hw3": 6
+    }
+  ],
+  "common": 4,
+  "states": {
+    "hw2": {
+      "proposed": 14,
+      "needs_review": 6
+    },
+    "hw3": {
+      "tentative": 13,
+      "proposed": 7
+    }
+  },
+  "mean_gap": {
+    "hw2": 5,
+    "hw3": 7
+  },
+  "cost": {
+    "hw2": {
+      "mean_seconds": 11.012263749999999,
+      "mean_calls": 3.35
+    },
+    "hw3": {
+      "mean_seconds": 10.28299065,
+      "mean_calls": 4.35
+    }
+  },
+  "direct_only": {
+    "pairs": [
+      {
+        "task": "01_scores",
+        "sample": "S02"
+      },
+      {
+        "task": "01_scores",
+        "sample": "S04"
+      },
+      {
+        "task": "01_scores",
+        "sample": "S08",
+        "hw2": 0
+      },
+      {
+        "task": "01_scores",
+        "sample": "S14",
+        "hw2": 5
+      },
+      {
+        "task": "02_parking",
+        "sample": "S02",
+        "hw2": 14
+      },
+      {
+        "task": "02_parking",
+        "sample": "S05",
+        "hw3": 7
+      },
+      {
+        "task": "02_parking",
+        "sample": "S10"
+      },
+      {
+        "task": "03_words",
+        "sample": "S03"
+      },
+      {
+        "task": "03_words",
+        "sample": "S07",
+        "hw3": 5
+      },
+      {
+        "task": "03_words",
+        "sample": "S10",
+        "hw2": 1,
+        "hw3": 6
+      }
+    ],
+    "common": 1,
+    "mean_gap": {
+      "hw2": 1,
+      "hw3": 6
+    }
+  },
+  "workload": {
+    "flagged_items": 16,
+    "reports_with_flags": 13
+  },
+  "evidence_support": {
+    "hw2": [
+      12,
+      56
+    ],
+    "hw3": [
+      34,
+      80
+    ]
+  }
+}

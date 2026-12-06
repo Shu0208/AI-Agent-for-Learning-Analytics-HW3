@@ -1,0 +1,490 @@
+[
+  {
+    "task": "01_scores",
+    "sample": "S02",
+    "language": "en",
+    "status": "tentative",
+    "total": 95,
+    "functional_points": 60,
+    "points": {
+      "main_algorithm": 15,
+      "boundary": 10,
+      "specification": 5,
+      "readability": 5
+    },
+    "flagged_dimensions": [
+      "specification"
+    ],
+    "flags": [
+      {
+        "criterion": "specification",
+        "code": "blank_source",
+        "reason": "此引用指向空白行，請核對給分依據。",
+        "evidence": "L3",
+        "detail": "L3: "
+      }
+    ]
+  },
+  {
+    "task": "01_scores",
+    "sample": "S02",
+    "language": "zh-Hant",
+    "status": "proposed",
+    "total": 95,
+    "functional_points": 60,
+    "points": {
+      "main_algorithm": 10,
+      "boundary": 10,
+      "specification": 10,
+      "readability": 5
+    },
+    "flagged_dimensions": [],
+    "flags": []
+  },
+  {
+    "task": "01_scores",
+    "sample": "S04",
+    "language": "en",
+    "status": "tentative",
+    "total": 75,
+    "functional_points": 42,
+    "points": {
+      "main_algorithm": 15,
+      "boundary": 10,
+      "specification": 5,
+      "readability": 3
+    },
+    "flagged_dimensions": [
+      "boundary",
+      "readability"
+    ],
+    "flags": [
+      {
+        "criterion": "boundary",
+        "code": "boundary_full",
+        "reason": "邊界案例未通過，但邊界分數給滿分。請確認失敗原因是否屬於此項。",
+        "evidence": "T03",
+        "detail": "T03: input '60\\n', observed '1 60.00 0\\n', expected '1 60.00 1\\n'."
+      },
+      {
+        "criterion": "readability",
+        "code": "source_needed",
+        "reason": "引用的是測試案例，無法直接判斷命名與程式結構。請核對可讀性分數。",
+        "evidence": "T03",
+        "detail": "T03: input '60\\n', observed '1 60.00 0\\n', expected '1 60.00 1\\n'."
+      }
+    ]
+  },
+  {
+    "task": "01_scores",
+    "sample": "S04",
+    "language": "zh-Hant",
+    "status": "tentative",
+    "total": 77,
+    "functional_points": 42,
+    "points": {
+      "main_algorithm": 10,
+      "boundary": 10,
+      "specification": 10,
+      "readability": 5
+    },
+    "flagged_dimensions": [
+      "boundary"
+    ],
+    "flags": [
+      {
+        "criterion": "boundary",
+        "code": "boundary_full",
+        "reason": "邊界案例未通過，但邊界分數給滿分。請確認失敗原因是否屬於此項。",
+        "evidence": "T03",
+        "detail": "T03，輸入 '60\\n'，實際 '1 60.00 0\\n'，預期 '1 60.00 1\\n'。"
+      },
+      {
+        "criterion": "boundary",
+        "code": "blank_source",
+        "reason": "此引用指向空白行，請核對給分依據。",
+        "evidence": "L3",
+        "detail": "L3: "
+      }
+    ]
+  },
+  {
+    "task": "01_scores",
+    "sample": "S08",
+    "language": "en",
+    "status": "tentative",
+    "total": 35,
+    "functional_points": 0,
+    "points": {
+      "main_algorithm": 15,
+      "boundary": 10,
+      "specification": 5,
+      "readability": 5
+    },
+    "flagged_dimensions": [
+      "boundary",
+      "readability"
+    ],
+    "flags": [
+      {
+        "criterion": "boundary",
+        "code": "boundary_full",
+        "reason": "邊界案例未通過，但邊界分數給滿分。請確認失敗原因是否屬於此項。",
+        "evidence": "T02",
+        "detail": "T02: input '', observed '0 0.0 0\\n', expected '0 0.00 0\\n'."
+      },
+      {
+        "criterion": "readability",
+        "code": "source_needed",
+        "reason": "引用的是測試案例，無法直接判斷命名與程式結構。請核對可讀性分數。",
+        "evidence": "T01",
+        "detail": "T01: input '80 70 90\\n', observed '3 80.0 3\\n', expected '3 80.00 3\\n'."
+      }
+    ]
+  },
+  {
+    "task": "01_scores",
+    "sample": "S08",
+    "language": "zh-Hant",
+    "status": "tentative",
+    "total": 35,
+    "functional_points": 0,
+    "points": {
+      "main_algorithm": 10,
+      "boundary": 10,
+      "specification": 10,
+      "readability": 5
+    },
+    "flagged_dimensions": [
+      "boundary"
+    ],
+    "flags": [
+      {
+        "criterion": "boundary",
+        "code": "boundary_full",
+        "reason": "邊界案例未通過，但邊界分數給滿分。請確認失敗原因是否屬於此項。",
+        "evidence": "T02",
+        "detail": "T02，輸入 ''，實際 '0 0.0 0\\n'，預期 '0 0.00 0\\n'。"
+      },
+      {
+        "criterion": "boundary",
+        "code": "blank_source",
+        "reason": "此引用指向空白行，請核對給分依據。",
+        "evidence": "L3",
+        "detail": "L3: "
+      }
+    ]
+  },
+  {
+    "task": "01_scores",
+    "sample": "S14",
+    "language": "en",
+    "status": "tentative",
+    "total": 30,
+    "functional_points": 0,
+    "points": {
+      "main_algorithm": 15,
+      "boundary": 5,
+      "specification": 5,
+      "readability": 5
+    },
+    "flagged_dimensions": [
+      "readability"
+    ],
+    "flags": [
+      {
+        "criterion": "readability",
+        "code": "source_needed",
+        "reason": "引用的是測試案例，無法直接判斷命名與程式結構。請核對可讀性分數。",
+        "evidence": "T02",
+        "detail": "T02: input '', execution status syntax_error, recorded detail: SyntaxError: '(' was never closed"
+      }
+    ]
+  },
+  {
+    "task": "01_scores",
+    "sample": "S14",
+    "language": "zh-Hant",
+    "status": "tentative",
+    "total": 25,
+    "functional_points": 0,
+    "points": {
+      "main_algorithm": 10,
+      "boundary": 5,
+      "specification": 5,
+      "readability": 5
+    },
+    "flagged_dimensions": [
+      "boundary"
+    ],
+    "flags": [
+      {
+        "criterion": "boundary",
+        "code": "blank_source",
+        "reason": "此引用指向空白行，請核對給分依據。",
+        "evidence": "L3",
+        "detail": "L3: "
+      }
+    ]
+  },
+  {
+    "task": "02_parking",
+    "sample": "S02",
+    "language": "en",
+    "status": "tentative",
+    "total": 69,
+    "functional_points": 36,
+    "points": {
+      "main_algorithm": 15,
+      "boundary": 10,
+      "specification": 5,
+      "readability": 3
+    },
+    "flagged_dimensions": [
+      "boundary"
+    ],
+    "flags": [
+      {
+        "criterion": "boundary",
+        "code": "boundary_full",
+        "reason": "邊界案例未通過，但邊界分數給滿分。請確認失敗原因是否屬於此項。",
+        "evidence": "T03",
+        "detail": "T03: input '1\\n', observed '0\\n', expected '30\\n'."
+      }
+    ]
+  },
+  {
+    "task": "02_parking",
+    "sample": "S02",
+    "language": "zh-Hant",
+    "status": "tentative",
+    "total": 76,
+    "functional_points": 36,
+    "points": {
+      "main_algorithm": 15,
+      "boundary": 10,
+      "specification": 10,
+      "readability": 5
+    },
+    "flagged_dimensions": [
+      "boundary"
+    ],
+    "flags": [
+      {
+        "criterion": "boundary",
+        "code": "boundary_full",
+        "reason": "邊界案例未通過，但邊界分數給滿分。請確認失敗原因是否屬於此項。",
+        "evidence": "T03",
+        "detail": "T03，輸入 '1\\n'，實際 '0\\n'，預期 '30\\n'。"
+      }
+    ]
+  },
+  {
+    "task": "02_parking",
+    "sample": "S05",
+    "language": "en",
+    "status": "proposed",
+    "total": 93,
+    "functional_points": 60,
+    "points": {
+      "main_algorithm": 15,
+      "boundary": 10,
+      "specification": 5,
+      "readability": 3
+    },
+    "flagged_dimensions": [],
+    "flags": []
+  },
+  {
+    "task": "02_parking",
+    "sample": "S05",
+    "language": "zh-Hant",
+    "status": "proposed",
+    "total": 100,
+    "functional_points": 60,
+    "points": {
+      "main_algorithm": 15,
+      "boundary": 10,
+      "specification": 10,
+      "readability": 5
+    },
+    "flagged_dimensions": [],
+    "flags": []
+  },
+  {
+    "task": "02_parking",
+    "sample": "S10",
+    "language": "en",
+    "status": "tentative",
+    "total": 81,
+    "functional_points": 48,
+    "points": {
+      "main_algorithm": 15,
+      "boundary": 10,
+      "specification": 5,
+      "readability": 3
+    },
+    "flagged_dimensions": [
+      "boundary"
+    ],
+    "flags": [
+      {
+        "criterion": "boundary",
+        "code": "boundary_full",
+        "reason": "邊界案例未通過，但邊界分數給滿分。請確認失敗原因是否屬於此項。",
+        "evidence": "T10",
+        "detail": "T10: input '1440\\n', observed '150\\n', expected '160\\n'."
+      }
+    ]
+  },
+  {
+    "task": "02_parking",
+    "sample": "S10",
+    "language": "zh-Hant",
+    "status": "tentative",
+    "total": 88,
+    "functional_points": 48,
+    "points": {
+      "main_algorithm": 15,
+      "boundary": 10,
+      "specification": 10,
+      "readability": 5
+    },
+    "flagged_dimensions": [
+      "boundary"
+    ],
+    "flags": [
+      {
+        "criterion": "boundary",
+        "code": "boundary_full",
+        "reason": "邊界案例未通過，但邊界分數給滿分。請確認失敗原因是否屬於此項。",
+        "evidence": "T10",
+        "detail": "T10，輸入 '1440\\n'，實際 '150\\n'，預期 '160\\n'。"
+      }
+    ]
+  },
+  {
+    "task": "03_words",
+    "sample": "S03",
+    "language": "en",
+    "status": "tentative",
+    "total": 72,
+    "functional_points": 42,
+    "points": {
+      "main_algorithm": 15,
+      "boundary": 10,
+      "specification": 5,
+      "readability": 0
+    },
+    "flagged_dimensions": [
+      "boundary",
+      "readability"
+    ],
+    "flags": [
+      {
+        "criterion": "boundary",
+        "code": "boundary_full",
+        "reason": "邊界案例未通過，但邊界分數給滿分。請確認失敗原因是否屬於此項。",
+        "evidence": "T03",
+        "detail": "T03: input '123...!!\\n', observed '123...!! 1\\n', expected 'NONE 0\\n'."
+      },
+      {
+        "criterion": "readability",
+        "code": "source_needed",
+        "reason": "引用的是測試案例，無法直接判斷命名與程式結構。請核對可讀性分數。",
+        "evidence": "T03",
+        "detail": "T03: input '123...!!\\n', observed '123...!! 1\\n', expected 'NONE 0\\n'."
+      }
+    ]
+  },
+  {
+    "task": "03_words",
+    "sample": "S03",
+    "language": "zh-Hant",
+    "status": "tentative",
+    "total": 82,
+    "functional_points": 42,
+    "points": {
+      "main_algorithm": 15,
+      "boundary": 10,
+      "specification": 10,
+      "readability": 5
+    },
+    "flagged_dimensions": [
+      "boundary"
+    ],
+    "flags": [
+      {
+        "criterion": "boundary",
+        "code": "boundary_full",
+        "reason": "邊界案例未通過，但邊界分數給滿分。請確認失敗原因是否屬於此項。",
+        "evidence": "T03",
+        "detail": "T03，輸入 '123...!!\\n'，實際 '123...!! 1\\n'，預期 'NONE 0\\n'。"
+      }
+    ]
+  },
+  {
+    "task": "03_words",
+    "sample": "S07",
+    "language": "en",
+    "status": "proposed",
+    "total": 95,
+    "functional_points": 60,
+    "points": {
+      "main_algorithm": 15,
+      "boundary": 10,
+      "specification": 5,
+      "readability": 5
+    },
+    "flagged_dimensions": [],
+    "flags": []
+  },
+  {
+    "task": "03_words",
+    "sample": "S07",
+    "language": "zh-Hant",
+    "status": "proposed",
+    "total": 100,
+    "functional_points": 60,
+    "points": {
+      "main_algorithm": 15,
+      "boundary": 10,
+      "specification": 10,
+      "readability": 5
+    },
+    "flagged_dimensions": [],
+    "flags": []
+  },
+  {
+    "task": "03_words",
+    "sample": "S10",
+    "language": "en",
+    "status": "proposed",
+    "total": 76,
+    "functional_points": 48,
+    "points": {
+      "main_algorithm": 15,
+      "boundary": 5,
+      "specification": 5,
+      "readability": 3
+    },
+    "flagged_dimensions": [],
+    "flags": []
+  },
+  {
+    "task": "03_words",
+    "sample": "S10",
+    "language": "zh-Hant",
+    "status": "proposed",
+    "total": 70,
+    "functional_points": 48,
+    "points": {
+      "main_algorithm": 10,
+      "boundary": 5,
+      "specification": 5,
+      "readability": 2
+    },
+    "flagged_dimensions": [],
+    "flags": []
+  }
+]

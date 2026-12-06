@@ -1,0 +1,128 @@
+{
+  "exploratory_drafts": [
+    {
+      "task": "01_scores",
+      "sample": "S02",
+      "draft": 10,
+      "revised": 10
+    },
+    {
+      "task": "01_scores",
+      "sample": "S04",
+      "draft": 12,
+      "revised": 12
+    },
+    {
+      "task": "01_scores",
+      "sample": "S08",
+      "draft": 10,
+      "revised": 14
+    },
+    {
+      "task": "02_parking",
+      "sample": "S05",
+      "draft": 7,
+      "revised": 7
+    },
+    {
+      "task": "02_parking",
+      "sample": "S10",
+      "draft": 7,
+      "revised": 13
+    },
+    {
+      "task": "03_words",
+      "sample": "S07",
+      "draft": 5,
+      "revised": 13
+    },
+    {
+      "task": "03_words",
+      "sample": "S10",
+      "draft": 6,
+      "revised": 3
+    }
+  ],
+  "pairs": [
+    {
+      "task": "01_scores",
+      "sample": "S02"
+    },
+    {
+      "task": "01_scores",
+      "sample": "S04"
+    },
+    {
+      "task": "01_scores",
+      "sample": "S08",
+      "hw2": 0
+    },
+    {
+      "task": "01_scores",
+      "sample": "S14",
+      "hw2": 5
+    },
+    {
+      "task": "02_parking",
+      "sample": "S02",
+      "hw2": 14
+    },
+    {
+      "task": "02_parking",
+      "sample": "S05"
+    },
+    {
+      "task": "02_parking",
+      "sample": "S10"
+    },
+    {
+      "task": "03_words",
+      "sample": "S03"
+    },
+    {
+      "task": "03_words",
+      "sample": "S07",
+      "hw3": 13
+    },
+    {
+      "task": "03_words",
+      "sample": "S10",
+      "hw2": 1
+    }
+  ],
+  "common": 0,
+  "states": {
+    "hw2": {
+      "proposed": 14,
+      "needs_review": 6
+    },
+    "hw3": {
+      "needs_review": 14,
+      "proposed": 6
+    }
+  },
+  "mean_gap": {
+    "hw2": null,
+    "hw3": null
+  },
+  "cost": {
+    "hw2": {
+      "mean_seconds": 11.012263749999999,
+      "mean_calls": 3.35
+    },
+    "hw3": {
+      "mean_seconds": 14.0009412,
+      "mean_calls": 4.35
+    }
+  },
+  "evidence_support": {
+    "hw2": [
+      4,
+      56
+    ],
+    "hw3": [
+      4,
+      24
+    ]
+  }
+}
